@@ -1,0 +1,7 @@
+# انسخ هذا الملف خارج المستودع ولا تضع أسراراً فيه.
+TARGET=example.com
+AUTHORIZATION_REF=ticket-or-contract-id
+WINDOW_END_UTC=2030-01-01T00:00:00Z
+MAX_RATE=5
+CONTACT=security@example.com
+OUTPUT_DIR=./evidence/example.com
